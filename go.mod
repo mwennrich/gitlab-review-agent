@@ -3,7 +3,7 @@ module github.com/mwennrich/gitlab-review-agent
 go 1.27
 
 require (
-	github.com/modelcontextprotocol/go-sdk v1.8.0
+	github.com/modelcontextprotocol/go-sdk v1.9.0
 	github.com/openai/openai-go/v3 v3.84.0
 	gitlab.com/gitlab-org/api/client-go/v3 v3.30.0
 )
